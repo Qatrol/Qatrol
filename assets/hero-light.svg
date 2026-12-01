@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="110" viewBox="0 0 760 110" role="img" aria-label="Александр Щуров">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="90" viewBox="0 0 760 90" role="img" aria-label="Александр Щуров">
   <defs>
     <linearGradient id="shine" x1="-0.35" y1="0" x2="0.35" y2="0">
-      <stop offset="0" stop-color="#8b6fd6"/>
-      <stop offset="0.5" stop-color="#3f2a86"/>
-      <stop offset="1" stop-color="#8b6fd6"/>
+      <stop offset="0" stop-color="#1f2328"/>
+      <stop offset="0.5" stop-color="#7c5cd6"/>
+      <stop offset="1" stop-color="#1f2328"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="-0.7 0;0.7 0" dur="6s" repeatCount="indefinite"/>
     </linearGradient>
     <style>
       .name {
         font-family: "Cascadia Code", "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
-        font-size: 52px;
+        font-size: 42px;
         font-weight: 700;
         letter-spacing: 1px;
         fill: url(#shine);
       }
     </style>
   </defs>
-  <text x="380" y="72" text-anchor="middle" class="name">Александр Щуров</text>
+  <text x="380" y="60" text-anchor="middle" class="name">Александр Щуров</text>
 </svg>
