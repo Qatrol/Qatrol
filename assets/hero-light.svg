@@ -1,10 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="90" viewBox="0 0 760 90" role="img" aria-label="Александр Щуров">
   <defs>
-    <linearGradient id="shine" x1="-0.35" y1="0" x2="0.35" y2="0">
+    <linearGradient id="shine" x1="-1" y1="0" x2="2" y2="0">
       <stop offset="0" stop-color="#1f2328"/>
+      <stop offset="0.333" stop-color="#1f2328"/>
       <stop offset="0.5" stop-color="#7c5cd6"/>
+      <stop offset="0.667" stop-color="#1f2328"/>
       <stop offset="1" stop-color="#1f2328"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-0.7 0;0.7 0" dur="6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="7s" repeatCount="indefinite"/>
     </linearGradient>
     <style>
       .name {
